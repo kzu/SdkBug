@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2011/08/nuspec.xsd">
+  <metadata>
+    <id>CustomSdk</id>
+    <version>42.42.42</version>
+    <authors>Daniel Cazzulino</authors>
+    <developmentDependency>true</developmentDependency>
+    <description>CustomSdk</description>
+  </metadata>
+  <files>
+    <file src="Sdk.props" target="sdk\Sdk.props" />
+    <file src="Sdk.targets" target="sdk\Sdk.targets" />
+  </files>
+</package>
